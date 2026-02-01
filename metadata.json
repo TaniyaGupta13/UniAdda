@@ -1,0 +1,7 @@
+{
+  "name": "UniAdda",
+  "description": "A safe, campus-only marketplace for students to buy, sell, rent, and exchange items.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
